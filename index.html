@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title>Narak Simulator</title>
+    </head>
+    <body>
+        <h1 id ="text" style="text-align: center;">Choose a stock to invest in and<br>Don't. Lose. Money.</h1>
+        <div class="stonks">
+            <button id="yeskia" style="background-color: oklch(55% 0.25 260);">Buy Yeskia Phones<br>($150)</button>
+            <button id="bighard" style="background-color: oklch(90% 0.21554 114.604);">Buy Bighard Electronics<br>($200)</button>
+            <button id="gapple" style="background-color: oklch(81.746% 0.27534 142.816);">Buy Green Apple Phones<br>($175)</button>
+            <button id="fony" style="background-color: oklch(83.872% 0.1664 169.831);">Buy Fony Entertainment<br>($210)</button>
+        </div>
+        <div id="chart-container" style="width: 600px; margin: 0 auto; margin-top: 100px;">
+            <canvas id="marketChart"></canvas>
+        </div>
+        <div class="money">$1000</div>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="script.js" defer></script>
+    </body>
+</html>
