@@ -119,10 +119,8 @@ function calculateNewPrice(currentPrice, normalRange, companyName) {
 
     if (roll > 0.995) {
         change = Math.round((Math.random() * 40) + 20); 
-        console.log(`${companyName} is skyrocketing!`);
     } else if (roll < 0.005) {
         change = -Math.round((Math.random() * 40) + 20);
-        console.log(`${companyName} is crashing!`);
     } else {
         change = Math.round((Math.random() - 0.5) * normalRange);
     }
